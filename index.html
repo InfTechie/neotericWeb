@@ -1,645 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Expert procurement services for government and municipalities. Reliable, efficient, and compliant solutions for all your procurement needs.">
-    <meta name="author" content="Neoteric Trading services">
-    <title>Neoteric Trading Services | Procurement Solutions</title>
-    <link rel="icon"  type="image/png" href="favicon192x192.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        /* Custom CSS for elements that need more specific styling */
-        .hero-gradient {
-            background: linear-gradient(135deg, #2b8a3e 0%, #5c940d 100%);
-        }
-        .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-        .testimonial-card {
-            transition: all 0.3s ease;
-        }
-        .testimonial-card:hover {
-            transform: scale(1.02);
-        }
-        .nav-link {
-            position: relative;
-        }
-        .nav-link:after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -2px;
-            left: 0;
-            background-color: #3b82f6;
-            transition: width 0.3s ease;
-        }
-        .nav-link:hover:after {
-            width: 100%;
-        }
-        .animate-bounce-slow {
-            animation: bounce-slow 2s infinite;
-        }
-        @keyframes bounce-slow {
-            0%, 100% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-10px);
-            }
-        }
-    </style>
-</head>
-<body class="font-sans antialiased text-gray-800">
-    <!-- Navigation -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <div class="flex-shrink-0 flex items-center">
-                        <img src="https://live.staticflickr.com/65535/54670772921_e7576599d6_n.jpg" alt="Procurement logo" class=" text-green-600 text-2xl mr-2 h-10 w-10"></i>
-                        <span class="text-xl font-bold text-green-600">Neoteric Trading Services</span>
-                    </div>
-                </div>
-                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
-                    <a href="#home" class="nav-link text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Home</a>
-                    <a href="#services" class="nav-link text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Services</a>
-                    <a href="#about" class="nav-link text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">About</a>
-                    <a href="./clients.html" class="nav-link text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Clients</a>
-                    <a href="./certificates.html" class="nav-link text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">B-BBEE Certificate</a>
-                    <a href="#contact" class="bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-green-700 transition duration-300">Contact Us</a>
-                </div>
-                <div class="-mr-2 flex items-center md:hidden">
-                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
-                        <span class="sr-only">Open main menu</span>
-                        <i class="fas fa-bars"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden md:hidden">
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:text-blue-600 hover:bg-gray-50">Home</a>
-                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:text-blue-600 hover:bg-gray-50">Services</a>
-                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:text-blue-600 hover:bg-gray-50">About</a>
-                <a href="./clients.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:text-blue-600 hover:bg-gray-50">Clients</a>
-                <a href="./certificates.html" class="nav-link text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">B-BBEE Certificate</a>
-                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-blue-600 hover:bg-blue-700">Contact Us</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-gradient text-white py-20 md:py-32">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 mb-10 md:mb-0">
-                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Looking for a CSD Compliant and Responsive Vendor that can Deliver Anything?</h1>
-                    <p class="text-xl mb-8 text-blue-100">Our main goal is to assist South African municipalities and SOE's by procuring goods and services that they struggle to procure.</p>
-                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-                        <a href="#contact" class="bg-white text-green-600 hover:bg-gray-100 px-6 py-3 rounded-md text-lg font-semibold text-center transition duration-300">Get Started</a>
-                        <a href="#services" class="border-2 border-white text-white hover:bg-white hover:text-green-600 px-6 py-3 rounded-md text-lg font-semibold text-center transition duration-300">Our Services</a>
-                    </div>
-                </div>
-                <div class="flex flex-col items-center space-y-6">
-  <!-- First image with audio button -->
-  <div class="md:w-1/2 flex justify-center">
-    <img src="https://live.staticflickr.com/65535/54671108160_770b94eb86_w.jpg" alt="Procurement illustration" class="rounded-lg shadow-2xl max-w-full h-auto ml-10">
-    <button onclick="playAudio()" class="text-green-600 hover:text-green-800 text-3xl focus:outline-none ml-2">
-      🔊 
-    </button>  
-  </div>
-  <audio id="pronunciationAudio" src="https://dictionary.cambridge.org/media/english/uk_pron/c/cdo/cdo06/cdo0623ukneot2680.mp3"></audio>
-</br>
-</br>
-  <!-- Second image -->
-  <div class="md:w-1/2 flex justify-center">
-    <img src="https://live.staticflickr.com/65535/54675665542_da27f910e4_c.jpg" alt="Procurement illustration" class="rounded-lg shadow-2xl max-w-full h-auto">
-  </div>
-</div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="bg-gray-50 py-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
-                <div class="p-6 bg-white rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-green-600 mb-2">5+</div>
-                    <div class="text-gray-600">Years Experience</div>
-                </div>
-                <div class="p-6 bg-white rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-green-600 mb-2">30+ </div>
-                    <div class="text-gray-600">Municipalities & SOEs</div>
-                </div>
-                <div class="p-6 bg-white rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-green-600 mb-2">100%</div>
-                    <div class="text-gray-600">Responsive Rate</div>
-                </div>
-                <div class="p-6 bg-white rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-green-600 mb-2">1000+ </div>
-                    <div class="text-gray-600">RFQ and Tender Submissions</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section NOT SURE-->
-    <section id="services" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Procurement Services</h2>
-                <div class="w-20 h-1 bg-green-600 mx-auto mb-6"></div>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto text-justify">We assist by offering comprehensive procurement support to municipalities and SOEs. Our experienced team can assist in product identification (finding the products you need and contacting the relevant suppliers),  responsive bidding (we will respond with a compliant bid) and swift delivery once the purchase order has been issued. We always aim to be responsive, competitive and provide value for money!</p><br>
-                <p  class="text-xl max-w-xl mx-auto"><a href="./clients.html" class="bg-white text-green-600 hover:bg-gray-100 px-6 py-3 rounded-md text-lg font-semibold text-center transition duration-300">Check out these examples</a>
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-               
-             
-                <!-- Service 1 -->
-                <div class="service-card bg-white p-8 rounded-lg shadow-lg border border-gray-100 transition duration-300">
-                    <div class="text-green-600 mb-4">
-                        <i class="fas fa-search-dollar text-4xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Strategic Procurement</h3>
-                    <p class="text-gray-600 mb-4 ">We are a 100% black owned local SMME, partly woman owned, partly youth owned. </p>
-                    <ul class="text-gray-600 space-y-2">
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>B-BBEE level 1</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Small, Micro and Medium Enterprise</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>a Proudly South African Company</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="service-card bg-white p-8 rounded-lg shadow-lg border border-gray-100 transition duration-300">
-                    <div class="text-green-600 mb-4">
-                        <i class="fas fa-truck text-4xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Supplier Management</h3>
-                    <p class="text-gray-600 mb-4">We help you build and maintain strong supplier relationships to ensure quality, reliability, and continuous improvement.</p>
-                    <ul class="text-gray-600 space-y-2">
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Supplier performance evaluation</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Relationship development</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Risk assessment & mitigation</span>
-                        </li>
-                    </ul>
-                </div>
-                
-                
-                
-                <!-- Service 6 -->
-                <div class="service-card bg-white p-8 rounded-lg shadow-lg border border-gray-100 transition duration-300">
-                    <div class="text-green-600 mb-4">
-                        <i class="fas fa-globe text-4xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Global Sourcing</h3>
-                    <p class="text-gray-600 mb-4">We help you navigate international markets to source high-quality products at competitive prices while managing all complexities.</p>
-                    <ul class="text-gray-600 space-y-2">
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>International supplier identification</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Logistics & customs coordination</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Cultural & regulatory compliance</span>
-                        </li>
-                    </ul>
-                </div>
-                <!-- Service 4 -->
-                <div class="service-card bg-white p-8 rounded-lg shadow-lg border border-gray-100 transition duration-300">
-                    <div class="text-green-600 mb-4">
-                        <i class="fas fa-phone-alt text-4xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Emergency Supplier</h3>
-                    <p class="text-gray-600 mb-4">We can procure and supply any goods or service after hours and with short turnaround times. Contact us in times of emergency!</p>
-                    <ul class="text-gray-600 space-y-2">
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Compliant Vendor</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>24/7 Accessibility</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Fast Delivery</span>
-                        </li>
-                    </ul>
-                </div>
-                <!-- Service 4 -->
-                <div class="service-card bg-white p-8 rounded-lg shadow-lg border border-gray-100 transition duration-300">
-                    <div class="text-green-600 mb-4">
-                        <i class="fas fa-trophy text-4xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Prioritising Compliance</h3>
-                    <p class="text-gray-600 mb-4 ">By focusing on staying compliant, we ensure that we can offer our services, without delay. Our knowledge of public procurement, ensures that we are well versed in the rules, regulations and policies that govern public procurement. </p>
-                    <ul class="text-gray-600 space-y-2">
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>CSD registered</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Tax compliant</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>MFMA and PFMA compliant procurement</span>
-                        </li>
-                    </ul>
-                </div>
-                   <!-- Service 5 -->
-                <div class="service-card bg-white p-8 rounded-lg shadow-lg border border-gray-100 transition duration-300">
-                    <div class="text-green-600 mb-4">
-                        <i class="fas fa-cogs text-4xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Procurement Optimization</h3>
-                    <p class="text-gray-600 mb-4">We streamline your procurement processes to increase efficiency, reduce costs, and improve compliance across your organization.</p>
-                    <ul class="text-gray-600 space-y-2">
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Process mapping & redesign</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Technology implementation</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
-                            <span>Policy & compliance framework</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row items-center">
-                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
-                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Our team" class="rounded-lg shadow-xl w-full">
-                </div>
-                <div class="lg:w-1/2">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">About Neoteric Trading Services</h2>
-                    <div class="w-20 h-1 bg-green-600 mb-6"></div>
-                    <p class="text-gray-600 mb-6 text-justify">Founded in 2019 by a young entrepreneur who identified a gap in the procurement of State Owned Enterprises and municipalities. With all the bureaucracy and red-tape in government procurement, we noticed the delays and inefficiencies in public procurement. Municipalities were advertising RFQs and getting little or no responses. Neoteric Trading Services has grown into a dynamic procurement agent addressing this gap that entities constrained by procurement regulations are facing.  </p>
-                                      
-                    <div class="mb-8">
-                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Our Mission</h3>
-                        <p class="text-gray-600">To bridge the gap of what municipalities and SOEs need, and what is available in the open market.</p>
-                    </div>
-                    
-                    <div class="mb-8">
-                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Our Values</h3>
-                          <p class="text-gray-600">We pursue <b>ethical procurement</b> as a core value. Our NICE values are as follows:</p><br>
-                        <div class="grid grid-cols-1 md:grid-cols-1 gap-4">
-                              <div class="flex items-start">
-                                <div class="bg-green-100 p-2 rounded-full mr-3">
-                                    <i class="fas fa-lightbulb text-green-600"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-gray-900 ml-2">Neoteric</h4>
-                                    <p class="text-gray-600 text-sm ml-2">We continuously seek new and innovative ways to serve our clients.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start">
-                                <div class="bg-green-100 p-2 rounded-full mr-3">
-                                    <i class="fas fa-handshake text-green-600"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-gray-900">Integrity</h4>
-                                    <p class="text-gray-600 text-sm">We conduct business with honesty,  strong moral and ethical principles.</p>
-                                </div>
-                            </div>
-                          
-                            <div class="flex items-start">
-                                <div class="bg-green-100 p-2 rounded-full mr-3">
-                                    <i class="fas fa-users text-green-600"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-gray-900">Collaboration</h4>
-                                    <p class="text-gray-600 text-sm">We listen attentively and work closely with clients to achieve shared success.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start">
-                                <div class="bg-green-100 p-2 rounded-full mr-3">
-                                    <i class="fas fa-trophy text-green-600"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-gray-900">Excellence</h4>
-                                    <p class="text-gray-600 text-sm">We strive to deliver the highest standards in everything we do.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                  
-                    
-                    <a href="#contact" class="inline-block bg-green-600 text-white px-6 py-3 rounded-md font-medium hover:bg-green-700 transition duration-300">Contact Us</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-   
-
-    <!-- CTA Section -->
-    <section class="py-20 bg-green-600 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl font-bold mb-6">Ready to Transform Your Procurement?</h2>
-            <p class="text-xl mb-8 max-w-3xl mx-auto">Schedule a free consultation with our procurement experts to discuss how we can help your business achieve significant cost savings and operational improvements.</p>
-            <a href="#contact" class="bg-white text-green-600 hover:bg-gray-100 px-8 py-4 rounded-md text-lg font-semibold inline-block transition duration-300">Get Your Free Consultation</a>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row">
-                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Get In Touch</h2>
-                    <div class="w-20 h-1 bg-green-600 mb-6"></div>
-                    <p class="text-gray-600 mb-8">Have questions about our services or want to discuss your procurement needs? Our team is ready to help.</p>
-                    
-                    <div class="space-y-6">
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-full mr-4">
-                                <i class="fas fa-map-marker-alt text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-900 mb-1">Our Office</h4>
-                                <p class="text-gray-600">Belmont Avenue <br>Cape Town, </br>Western Cape</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-full mr-4">
-                                <i class="fas fa-phone-alt text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-900 mb-1">Call or WhatsApp Us</h4>
-                                <p class="text-gray-600">+27 (69) 237-7140</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex items-start">
-                            <div class="bg-green-100 p-3 rounded-full mr-4">
-                                <i class="fas fa-envelope text-green-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-900 mb-1">Email Us</h4>
-                                <p class="text-gray-600">neoterictradingservices@gmail.com<br>salaaghuddeenjacobs@gmail.com<br>rugayajacobs9@gmail.com</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                  
-                </div>
-                
-                <div class="lg:w-1/2">
-                    <div class="bg-gray-50 p-8 rounded-lg shadow-md">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
-                        <form action="https://formspree.io/f/xjkovkzb" method="POST" class="space-y-4">
-                            <div>
-                                <label for="name" class="block text-gray-700 font-medium mb-2">Full Name</label>
-                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
-                            </div>
-                            
-                            <div>
-                                <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
-                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
-                                <input type="hidden" name="_replyto" id="replyto">
-
-                            </div>
-                            
-                            <div>
-                                <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
-                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
-                            </div>
-                            
-                            <div>
-                                <label for="company" class="block text-gray-700 font-medium mb-2">Company Name</label>
-                                <input type="text" id="company" name="company" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
-                            </div>
-                            
-                            <div>
-                                <label for="service" class="block text-gray-700 font-medium mb-2">Service Interested In</label>
-                                <select id="service" name="service" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
-                                    <option value="">Request a Quote</option>
-                                    <option value="Strategic Sourcing">Strategic Procurement</option>
-                                    <option value="Supplier Management">Supplier Management</option>
-                                    <option value="Procurement Optimization">Procurement Optimization</option>
-                                    <option value="Procurement Optimization">Emergency Supply</option>
-                                    <option value="Global Sourcing">Global Sourcing</option>                           
-                                    <option value="Other">Other</option>
-                                </select>
-                            </div>
-                            
-                            <div>
-                                <label for="message" class="block text-gray-700 font-medium mb-2">Your Message</label>
-                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
-                            </div>
-                            
-                            <button type="submit" class="w-full bg-green-600 text-white py-3 px-4 rounded-md font-medium hover:bg-green-700 transition duration-300">Send Message</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Neoteric Trading Services</h3>
-                    <p class="text-gray-400 text-justify">Delivering strategic procurement solutions that drive efficiency, reduce costs, and maximize value for your business.</p>
-                </div>
-                
-                <div>
-                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
-                    <ul class="space-y-2">
-                        <li><a href="#home" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
-                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Services</a></li>
-                        <li><a href="#about" class="text-gray-400 hover:text-white transition duration-300">About Us</a></li>
-                        <li><a href="./clients.html" class="text-gray-400 hover:text-white transition duration-300">Clients</a></li>
-                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
-                    </ul>
-                </div>               
-                <div>
-                    <h4 class="font-bold text-lg mb-4" >Services</h4>
-                    <ul class="space-y-2">
-                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Global Sourcing</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Strategic Procurement</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Supplier Management</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Emergency Supplier</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Procurement Optimization</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Prioritising Compliance</a></li>
-                    </ul>
-                </div>                
-            </div>
-            
-            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-                <p class="text-gray-400 mb-4 md:mb-0">© 2019 Neoteric Trading Services. All rights reserved.</p>
-                <div class="flex space-x-6">
-                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
-                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a>
-                    
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="fixed bottom-8 right-8 bg-green-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <script>
-        // Mobile menu toggle
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
-                    
-                    // Close mobile menu if open
-                    if (!mobileMenu.classList.contains('hidden')) {
-                        mobileMenu.classList.add('hidden');
-                    }
-                }
-            });
-        });
-        
-        // Back to top button
-        const backToTopButton = document.getElementById('backToTop');
-        
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 300) {
-                backToTopButton.classList.remove('opacity-0', 'invisible');
-                backToTopButton.classList.add('opacity-100', 'visible');
-            } else {
-                backToTopButton.classList.remove('opacity-100', 'visible');
-                backToTopButton.classList.add('opacity-0', 'invisible');
-            }
-        });
-        
-        backToTopButton.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-        
-        // Form submission
-        const contactForm = document.getElementById('contactForm');
-        
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            
-            // Get form values
-            const formData = new FormData(contactForm);
-            const formValues = Object.fromEntries(formData.entries());
-            
-            // Here you would typically send the form data to a server
-            console.log('Form submitted:', formValues);
-            
-            // Show success message
-            alert('Thank you for your message! We will get back to you soon.');
-            
-            // Reset form
-            contactForm.reset();
-        });
-        
-        // Animate elements when they come into view
-        const animateOnScroll = () => {
-            const elements = document.querySelectorAll('.service-card, .testimonial-card');
-            
-            elements.forEach(element => {
-                const elementPosition = element.getBoundingClientRect().top;
-                const screenPosition = window.innerHeight / 1.2;
-                
-                if (elementPosition < screenPosition) {
-                    element.style.opacity = '1';
-                    element.style.transform = 'translateY(0)';
-                }
-            });
-        };
-        
-        // Set initial state for animation
-        document.querySelectorAll('.service-card, .testimonial-card').forEach(element => {
-            element.style.opacity = '0';
-            element.style.transform = 'translateY(20px)';
-            element.style.transition = 'all 0.6s ease';
-        });
-        
-        window.addEventListener('scroll', animateOnScroll);
-        window.addEventListener('load', animateOnScroll);
-    </script>
-    <script>
-  const form = document.getElementById('contactForm');
-  form.addEventListener('submit', function (e) {
-    const emailInput = document.getElementById('email');
-    const replyToInput = document.getElementById('replyto');
-    replyToInput.value = emailInput.value;
-     setTimeout(() => {
-      form.reset();
-    }, 200);
-  });
-</script>
-<script>
-  function playAudio() {
-    document.getElementById('pronunciationAudio').play();
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Government Procurement &amp; Supply | Neoteric Trading Services</title>
+<meta name="description" content="CSD-registered, B-BBEE Level 1 supplier in Cape Town. We source and deliver goods and services for municipalities, SOEs and tertiary institutions.">
+<link rel="canonical" href="https://neoterictradingservices.co.za/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neoteric Trading Services">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:title" content="Government Procurement &amp; Supply | Neoteric Trading Services">
+<meta property="og:description" content="CSD-registered, B-BBEE Level 1 supplier in Cape Town. We source and deliver goods and services for municipalities, SOEs and tertiary institutions.">
+<meta property="og:url" content="https://neoterictradingservices.co.za/">
+<meta property="og:image" content="https://neoterictradingservices.co.za/images/social-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://neoterictradingservices.co.za/#organization",
+   "name": "Neoteric Trading Services",
+   "legalName": "Neoteric Trading Services (Pty) Ltd",
+   "url": "https://neoterictradingservices.co.za/",
+   "logo": "https://neoterictradingservices.co.za/images/neoteric-logo.png",
+   "image": "https://neoterictradingservices.co.za/images/social-share.png",
+   "slogan": "Hassle-free procurement service",
+   "description": "CSD-registered, B-BBEE Level 1 procurement and supply company serving South African municipalities, state-owned enterprises and tertiary institutions.",
+   "foundingDate": "2019",
+   "email": "neoterictradingservices@gmail.com",
+   "telephone": "+27692377140",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Belmont Avenue, Lansdowne",
+    "addressLocality": "Cape Town",
+    "addressRegion": "Western Cape",
+    "postalCode": "7780",
+    "addressCountry": "ZA"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "South Africa"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Salaaghuddeen Jacobs",
+    "jobTitle": "Founder and CEO"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://neoterictradingservices.co.za/#website",
+   "url": "https://neoterictradingservices.co.za/",
+   "name": "Neoteric Trading Services",
+   "publisher": {
+    "@id": "https://neoterictradingservices.co.za/#organization"
+   },
+   "inLanguage": "en-ZA"
   }
+ ]
+}
 </script>
+<meta name="theme-color" content="#067a44">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon192x192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="./"><img src="images/neoteric-logo.webp" width="560" height="168" alt="Neoteric Trading Services home"></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><ul>
+<li><a href="./" aria-current="page">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="what-we-supply.html">What We Supply</a></li>
+<li><a href="clients.html">Clients</a></li>
+<li><a href="certificates.html">Compliance</a></li>
+<li><a class="btn" href="contact.html">Contact us</a></li>
+</ul></nav>
+</div></header>
 
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><h1>Need it? We’ll source it.</h1>
+<p class="lead">We are a CSD-registered procurement company that finds, quotes and delivers the goods and services South African municipalities, state-owned enterprises and tertiary institutions struggle to procure.</p>
+<div class="actions"><a class="btn" href="contact.html">Request a quote</a><a class="btn line" href="what-we-supply.html">See what we supply</a></div></div>
+<div class="sheet"><h2>Some of what we’ve delivered</h2><ul>
+<li><span>Laptops and printers</span><span>Delivered</span></li><li><span>Drones and drone repairs</span><span>Delivered</span></li><li><span>Wheely bins</span><span>Delivered</span></li><li><span>First aid and medical supplies</span><span>Delivered</span></li><li><span>Vehicle wrapping</span><span>Delivered</span></li><li><span>Mobile homes</span><span>Delivered</span></li><li><span>Branded fireproof bags</span><span>Delivered</span></li>
+</ul><p>Everyday essentials and the hard-to-find.</p></div>
+</div></section>
+<section class="figures" aria-label="Neoteric in numbers"><div class="wrap"><dl>
+<div><dt>Years in business</dt><dd>7+</dd></div><div><dt>Municipalities and SOEs</dt><dd>30+</dd></div><div><dt>RFQ and tender submissions</dt><dd>1000+</dd></div><div><dt>Responsive rate</dt><dd>100%</dd></div>
+</dl></div></section>
+<section class="band"><div class="wrap">
+<div class="head"><h2>How it works</h2><p>RFQs often get few or no responses. We make sure yours gets one.</p></div>
+<ol class="three steps" style="list-style:none;margin:0;padding:0">
+<li><h3>Send us your requirement</h3><p>Share the RFQ, tender or a description of what you need. We identify the product and contact the relevant suppliers.</p></li>
+<li><h3>Receive a compliant bid</h3><p>We respond with competitive pricing and the documents your supply chain team needs.</p></li>
+<li><h3>Take delivery</h3><p>Once the purchase order is issued, we arrange swift delivery to you.</p></li></ol>
+</div></section>
+<section class="band tint"><div class="wrap">
+<div class="head"><h2>Who we serve</h2></div>
+<ul class="rows">
+<li><h3>Municipalities and government</h3><div><p>Local and district municipalities and provincial government, supplied by a team that knows MFMA and PFMA procurement.</p><p><a href="clients.html">See our clients</a></p></div></li>
+<li><h3>State-owned enterprises</h3><div><p>Responsive quotes and reliable delivery for entities that work within strict procurement regulations.</p><p><a href="services.html">See our services</a></p></div></li>
+<li><h3>Tertiary institutions</h3><div><p>In 2026 we branched out to tertiary institutions, bringing the same compliant service to campuses.</p><p><a href="clients.html#tertiary">See the institutions we supply</a></p></div></li></ul>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="head"><h2>Trusted across the Western Cape</h2></div>
+<div class="strip"><img src="images/clients/city-of-cape-town.webp" width="440" height="141" alt="City of Cape Town" loading="lazy"><img src="images/clients/drakenstein-municipality.webp" width="419" height="240" alt="Drakenstein Municipality" loading="lazy"><img src="images/clients/garden-route-district-municipality.webp" width="440" height="157" alt="Garden Route District Municipality" loading="lazy"><img src="images/clients/hessequa-municipality.webp" width="440" height="137" alt="Hessequa Municipality" loading="lazy"><img src="images/clients/mossel-bay-municipality.webp" width="346" height="240" alt="Mossel Bay Municipality" loading="lazy"><img src="images/clients/west-coast-district-municipality.webp" width="241" height="240" alt="West Coast District Municipality" loading="lazy"><img src="images/clients/stellenbosch-university.webp" width="219" height="240" alt="Stellenbosch University" loading="lazy"><img src="images/clients/false-bay-college.webp" width="420" height="240" alt="False Bay College" loading="lazy"><img src="images/clients/sanparks.webp" width="214" height="240" alt="South African National Parks (SANParks)" loading="lazy"></div>
+<div class="actions"><a class="btn line" href="clients.html">View all clients</a></div>
+</div></section>
+<section class="close"><div class="wrap">
+<div><h2>Have an RFQ or tender open?</h2><p>Send it to us and we will respond with a compliant bid.</p></div>
+<a class="btn" href="contact.html">Request a quote</a>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><a class="logo" href="./"><img src="images/neoteric-logo.webp" width="560" height="168" alt="Neoteric Trading Services home"></a>
+<p>A family-run procurement company in Cape Town, founded in 2019. We supply municipalities, state-owned enterprises and tertiary institutions.</p></div>
+<div><h2>Pages</h2><ul>
+<li><a href="./">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="what-we-supply.html">What We Supply</a></li><li><a href="clients.html">Clients</a></li><li><a href="certificates.html">Compliance</a></li>
+<li><a href="contact.html">Contact</a></li></ul></div>
+<div><h2>Contact</h2><ul>
+<li><a href="tel:+27692377140">069 237 7140</a></li>
+<li><a href="https://wa.me/27692377140">WhatsApp us</a></li>
+<li><a href="mailto:neoterictradingservices@gmail.com">neoterictradingservices@gmail.com</a></li>
+<li>Belmont Avenue, Lansdowne, Cape Town, 7780</li></ul></div>
+</div>
+<div class="legal"><span>© 2019–2026 Neoteric Trading Services (Pty) Ltd. Reg. 2019/003653/07</span><a href="privacy.html">Privacy notice</a></div>
+</div></footer>
 </body>
 </html>
